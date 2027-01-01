@@ -1,0 +1,45 @@
+
+import java.util.Scanner;
+
+public class Biling_System {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("********** Billing System ***********");
+
+        String name;
+        int quantity;
+        double rate, total_Amount, final_Amount, discount = 0;
+
+        System.out.println("Enter Product Name:");
+        name = sc.nextLine();
+
+        System.out.println("Enter Product Quantity:");
+        quantity = sc.nextInt();
+
+        System.out.println("Enter Product Rate:");
+        rate = sc.nextDouble();
+
+        total_Amount = rate * quantity;
+
+        if (total_Amount >= 2000) {
+            discount = total_Amount * 0.10;
+        }
+
+        final_Amount = total_Amount - discount;
+
+        System.out.println("******* Final Bill ********");
+
+        System.out.println("Product Name: " + name);
+        System.out.println("Product Quantity: " + quantity);
+        System.out.println("Product Rate: Rs." + rate);
+        System.out.println("Total Amount: Rs." + total_Amount);
+        System.out.println("Discount Amount: Rs." + discount);
+        System.out.println("Final Bill Amount: Rs." + final_Amount);
+
+        System.out.println("Thank you for Visiting");
+
+        sc.close();
+    }
+}
